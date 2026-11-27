@@ -1,0 +1,2 @@
+lambda,selected,A1_metric,A1_mean,A1_endpoint,A1_fit_intercept,q_eff_mean,q_fit_log_abs,abs_mean,fit_min,fit_max,t_end,dt,Nr,Ntheta,Nphi,case_dir
+1,1,2.4693153205607162e-07,2.4742094439502590e-07,2.4737818719717770e-07,2.4693153205607162e-07,1.0019713214669650e+00,1.0019766934088121e+00,2.4727531739264682e-10,6.8,7.0,7.1,0.005,144,10,4,runs/axisym_p3_lambda_1_hi_n144_nphi4_fit6p8_7/lambda_1p0000000000

@@ -1,0 +1,19 @@
+{
+  "coordinate_system": "homothetic",
+  "interior_rho": 0.9,
+  "mean_spread_max_min": 1.8040935544617795e-05,
+  "mean_spread_p90_p10": 1.107084933192849e-05,
+  "median_rate_all_radii": 1.0106715378933302,
+  "median_rate_interior": 1.0106686677656,
+  "median_rate_scri": 1.0106745247062747,
+  "median_spread_max_min": 5.196910819904588e-06,
+  "median_spread_p90_p10": 3.189150652449513e-06,
+  "processed_path": "runs/decay_rate_homogeneity_sigma0p5_tau8p1_homothetic_nr48_scri_cluster20/homothetic/processed_rates.npz",
+  "rate_kind": "local_exponential_rate",
+  "raw_path": "runs/decay_rate_homogeneity_sigma0p5_tau8p1_homothetic_nr48_scri_cluster20/homothetic/raw_ylm_l0.npz",
+  "scri_rho": 1.0,
+  "summary_window": [
+    5.0,
+    8.1
+  ]
+}

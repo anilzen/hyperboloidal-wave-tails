@@ -1,0 +1,102 @@
+{
+  "cases": {
+    "homothetic": {
+      "case_dir": "runs/energy_balance_regular_dt0001/homothetic",
+      "data_path": "runs/energy_balance_regular_dt0001/homothetic/energy_balance.npz",
+      "summary": {
+        "balance_final_relative": -1.1713349732219617e-09,
+        "balance_max_abs_relative": 1.1794704437884801e-09,
+        "balance_rms_relative": 1.0480030697191607e-09,
+        "config_path": "runs/energy_balance_regular_dt0001/homothetic/config.json",
+        "coordinate_system": "homothetic",
+        "data_path": "runs/energy_balance_regular_dt0001/homothetic/energy_balance.npz",
+        "energy_final": 8.4537179511357e-17,
+        "energy_final_over_initial": 8.993454712790946e-11,
+        "energy_initial": 9.399856029866248e-07,
+        "flux_integral_final": 9.399856018010496e-07,
+        "flux_integral_final_over_initial": 0.9999999987387305,
+        "max_flux": 5.623274703750053e-06,
+        "mean_flux": 4.699458063200327e-07,
+        "num_samples": 10001,
+        "t_end": 1.9999999999997962,
+        "t_start": 0.0
+      }
+    },
+    "hyperboloid": {
+      "case_dir": "runs/energy_balance_regular_dt0001/hyperboloid",
+      "data_path": "runs/energy_balance_regular_dt0001/hyperboloid/energy_balance.npz",
+      "summary": {
+        "balance_final_relative": -1.358946538937784e-10,
+        "balance_max_abs_relative": 1.631694262843944e-10,
+        "balance_rms_relative": 1.3028323075135284e-10,
+        "config_path": "runs/energy_balance_regular_dt0001/hyperboloid/config.json",
+        "coordinate_system": "hyperboloid",
+        "data_path": "runs/energy_balance_regular_dt0001/hyperboloid/energy_balance.npz",
+        "energy_final": 2.4825243465073733e-09,
+        "energy_final_over_initial": 0.0014112774875614572,
+        "energy_initial": 1.759061820504854e-06,
+        "flux_integral_final": 1.7565792959192997e-06,
+        "flux_integral_final_over_initial": 0.998588722376544,
+        "max_flux": 5.866228969539093e-06,
+        "mean_flux": 8.782021259441077e-07,
+        "num_samples": 10001,
+        "t_end": 1.9999999999997962,
+        "t_start": 0.0
+      }
+    }
+  },
+  "command": [
+    "code/energy_balance_diagnostics.py",
+    "--output",
+    "runs/energy_balance_regular_dt0001",
+    "--nr",
+    "64",
+    "--ntheta",
+    "8",
+    "--nphi",
+    "12",
+    "--dt",
+    "0.0001",
+    "--t-end",
+    "2.0",
+    "--diag-every",
+    "2",
+    "--diag-scale",
+    "2.0",
+    "--dealias",
+    "1.0",
+    "1.0",
+    "1.0",
+    "--init-type",
+    "lm",
+    "--ell",
+    "2",
+    "--m",
+    "1",
+    "--amplitude",
+    "1.0",
+    "--r0",
+    "0.0",
+    "--sigma",
+    "0.2",
+    "--solver-ncc-cutoff",
+    "1e-18",
+    "--solver-entry-cutoff",
+    "1e-18",
+    "--no-use-cache"
+  ],
+  "created_utc": "2026-06-12T03:27:10.125321+00:00",
+  "git_commit": "d97a34128bf14aaf83934cb17fdea93ab5d7cb92",
+  "git_worktree_modified": true,
+  "output_dir": "runs/energy_balance_regular_dt0001",
+  "packages": {
+    "dedalus": "3.0.4",
+    "numpy": "2.4.0"
+  },
+  "python": "3.12.9 | packaged by conda-forge | (main, Mar  4 2025, 22:45:25) [Clang 18.1.8 ]",
+  "reproduce": [
+    "conda run -n dedalus3 python code/energy_balance_diagnostics.py",
+    "conda run -n dedalus3 python fig/energy_balance_diagnostics.py"
+  ],
+  "script": "code/energy_balance_diagnostics.py"
+}

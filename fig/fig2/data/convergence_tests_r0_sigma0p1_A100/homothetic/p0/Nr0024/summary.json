@@ -1,0 +1,18 @@
+{
+  "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0024/final_coefficients.npz",
+  "coefficient_l2": 3.84790890872192e-06,
+  "coefficient_linf": 2.155649320929756e-06,
+  "coefficient_shape": [
+    2,
+    29,
+    24
+  ],
+  "config_path": "runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0024/config.json",
+  "coordinate": "homothetic",
+  "final_time": 2.0,
+  "manifest_path": "runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0024/manifest.json",
+  "nr": 24,
+  "p": 0,
+  "solver_coordinate_system": "homothetic",
+  "solver_nonlinear_power": null
+}

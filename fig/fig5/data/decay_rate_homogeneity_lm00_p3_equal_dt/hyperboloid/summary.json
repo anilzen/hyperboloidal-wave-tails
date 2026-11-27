@@ -1,0 +1,19 @@
+{
+  "coordinate_system": "hyperboloid",
+  "interior_rho": 0.34428571428571,
+  "mean_spread_max_min": 0.9786850021731285,
+  "mean_spread_p90_p10": 0.2686518755808461,
+  "median_rate_all_radii": 1.9748467383265051,
+  "median_rate_interior": 1.9970701003676368,
+  "median_rate_scri": 1.0199866611364996,
+  "median_spread_max_min": 0.982369210943034,
+  "median_spread_p90_p10": 0.2645602515118297,
+  "processed_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/hyperboloid/processed_rates.npz",
+  "rate_kind": "local_power_index",
+  "raw_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/hyperboloid/raw_ylm_l0.npz",
+  "scri_rho": 1.0,
+  "summary_window": [
+    40.0,
+    80.0
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "coordinate": "stationary",
+  "errors": [
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0016/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        16
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 0.00027478888126300705,
+      "error_l2_rms": 9.020386947039826e-06,
+      "error_linf_abs": 0.0001843169265266625,
+      "is_reference": 0,
+      "nr": 16,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0024/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        24
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 1.304372668701716e-05,
+      "error_l2_rms": 3.4960857205373394e-07,
+      "error_linf_abs": 7.075794006524993e-06,
+      "is_reference": 0,
+      "nr": 24,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0032/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        32
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 2.2348644134205695e-07,
+      "error_l2_rms": 5.187548787874891e-09,
+      "error_linf_abs": 8.097110578637982e-08,
+      "is_reference": 0,
+      "nr": 32,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0040/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        40
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 9.093960864245878e-10,
+      "error_l2_rms": 1.888030859356077e-11,
+      "error_linf_abs": 3.42420334038971e-10,
+      "is_reference": 0,
+      "nr": 40,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0048/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        48
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 7.256056582141987e-12,
+      "error_l2_rms": 1.3752005747549162e-13,
+      "error_linf_abs": 2.4739232723093716e-12,
+      "is_reference": 0,
+      "nr": 48,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0056/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        56
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 3.6136249893027434e-13,
+      "error_l2_rms": 6.340668826538441e-15,
+      "error_linf_abs": 1.1908454452990483e-13,
+      "is_reference": 0,
+      "nr": 56,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0064/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        64
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 1.110704455303861e-14,
+      "error_l2_rms": 1.823032999841889e-16,
+      "error_linf_abs": 3.676806551428386e-15,
+      "is_reference": 0,
+      "nr": 64,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0080/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        80
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 7.255944646774896e-17,
+      "error_l2_rms": 1.065209352066423e-18,
+      "error_linf_abs": 3.935539404325604e-17,
+      "is_reference": 0,
+      "nr": 80,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0096/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        96
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 6.532532429520723e-17,
+      "error_l2_rms": 8.754512377404452e-19,
+      "error_linf_abs": 2.4403042371453544e-17,
+      "is_reference": 0,
+      "nr": 96,
+      "p": 3,
+      "reference_nr": 128
+    },
+    {
+      "coeff_path": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/Nr0128/final_coefficients.npz",
+      "common_shape": [
+        2,
+        29,
+        128
+      ],
+      "coordinate": "stationary",
+      "error_l2_abs": 0.0,
+      "error_l2_rms": 0.0,
+      "error_linf_abs": 0.0,
+      "is_reference": 1,
+      "nr": 128,
+      "p": 3,
+      "reference_nr": 128
+    }
+  ],
+  "l2_rms_fit": {
+    "fit_available": false,
+    "fit_curve": [],
+    "fit_enabled": false,
+    "fit_floor": 1e-13,
+    "fit_intercept": NaN,
+    "fit_kappa": NaN,
+    "fit_mask": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fit_nr": []
+  },
+  "minimum_l2_rms_error": 8.754512377404452e-19,
+  "minimum_linf_abs_error": 2.4403042371453544e-17,
+  "nr_values": [
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    80,
+    96,
+    128
+  ],
+  "p": 3,
+  "reference_nr": 128,
+  "solver_coordinate_system": "hyperboloid",
+  "solver_nonlinear_power": 3
+}

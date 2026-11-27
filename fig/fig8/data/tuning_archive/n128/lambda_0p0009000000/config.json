@@ -1,0 +1,49 @@
+{
+  "Nphi": 16,
+  "Ntheta": 10,
+  "Nr": 128,
+  "init_type": "axisym-counter-example",
+  "amplitude": 50.0,
+  "ell_init": 2,
+  "m_init": 2,
+  "r0": 0.3,
+  "sigma": 0.08,
+  "counter_example_kappa": 0.5,
+  "counter_example_lambda": 0.7905694150420949,
+  "tuning_lambda": 0.0009,
+  "rinne_lambda": 1.4142135623730951,
+  "rinne_normalize_angular": false,
+  "gauss_center": [
+    0.0,
+    0.0,
+    0.35
+  ],
+  "gauss_sigma": 0.08,
+  "t_end": 6.5,
+  "dt_sim": 0.005,
+  "dealias": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "nonlinear_power": 3,
+  "solver_ncc_cutoff": 1e-18,
+  "solver_entry_cutoff": 1e-18,
+  "solver_max_ncc_terms": null,
+  "return_coefficients": false,
+  "return_history": false,
+  "save_every": 1,
+  "output_scale": 1.0,
+  "diag_scale": 1.0,
+  "diag_extract_radii": [
+    1.0
+  ],
+  "diag_lmax": 2,
+  "diag_extract_every": 4,
+  "diag_energy_every": 4,
+  "diag_write_h5": false,
+  "diag_h5_dir": "viz3d",
+  "diag_h5_sim_dt": 0.05,
+  "diag_h5_max_writes": 200,
+  "diag_h5_scales": 1.0
+}

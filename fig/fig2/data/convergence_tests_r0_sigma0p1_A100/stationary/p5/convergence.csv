@@ -1,0 +1,11 @@
+coordinate,p,nr,reference_nr,is_reference,coeff_path,common_shape,error_l2_abs,error_l2_rms,error_linf_abs
+stationary,5,16,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0016/final_coefficients.npz,"[2, 29, 16]",0.0002747872576264346,9.020333648558179e-06,0.00018431809149206067
+stationary,5,24,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0024/final_coefficients.npz,"[2, 29, 24]",1.3044002117730102e-05,3.4961595437172953e-07,7.076133554358259e-06
+stationary,5,32,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0032/final_coefficients.npz,"[2, 29, 32]",2.237267745075909e-07,5.193127381431015e-09,8.106559615138992e-08
+stationary,5,40,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0040/final_coefficients.npz,"[2, 29, 40]",9.189245143987377e-10,1.9078131811902038e-11,3.4967180924660203e-10
+stationary,5,48,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0048/final_coefficients.npz,"[2, 29, 48]",1.309862296128455e-12,2.4825101101318797e-14,4.480707809674984e-13
+stationary,5,56,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0056/final_coefficients.npz,"[2, 29, 56]",8.297510542448862e-14,1.4559276789961297e-15,2.219932255814916e-14
+stationary,5,64,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0064/final_coefficients.npz,"[2, 29, 64]",1.6002998744382628e-14,2.6266208502293774e-16,4.13689250354024e-15
+stationary,5,80,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0080/final_coefficients.npz,"[2, 29, 80]",1.7227577855910925e-16,2.5290955125636643e-18,4.909250709354427e-17
+stationary,5,96,128,0,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0096/final_coefficients.npz,"[2, 29, 96]",5.972222804645925e-17,8.003618662131284e-19,1.6811952950495206e-17
+stationary,5,128,128,1,runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/Nr0128/final_coefficients.npz,"[2, 29, 128]",0.0,0.0,0.0

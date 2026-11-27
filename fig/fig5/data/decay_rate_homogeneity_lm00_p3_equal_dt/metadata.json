@@ -1,0 +1,108 @@
+{
+  "cases": {
+    "homothetic": {
+      "case_dir": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/homothetic",
+      "processed_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/homothetic/processed_rates.npz",
+      "raw_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/homothetic/raw_ylm_l0.npz",
+      "summary": {
+        "coordinate_system": "homothetic",
+        "interior_rho": 0.34428571428571,
+        "mean_spread_max_min": 0.0001709519128530897,
+        "mean_spread_p90_p10": 0.00013239415923453287,
+        "median_rate_all_radii": 1.0133129776191012,
+        "median_rate_interior": 1.0132936118300506,
+        "median_rate_scri": 1.0133828327922174,
+        "median_spread_max_min": 5.713032581411426e-05,
+        "median_spread_p90_p10": 3.9268125928471065e-05,
+        "processed_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/homothetic/processed_rates.npz",
+        "rate_kind": "local_exponential_rate",
+        "raw_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/homothetic/raw_ylm_l0.npz",
+        "scri_rho": 1.0,
+        "summary_window": [
+          4.0,
+          7.0
+        ]
+      }
+    },
+    "hyperboloid": {
+      "case_dir": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/hyperboloid",
+      "processed_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/hyperboloid/processed_rates.npz",
+      "raw_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/hyperboloid/raw_ylm_l0.npz",
+      "summary": {
+        "coordinate_system": "hyperboloid",
+        "interior_rho": 0.34428571428571,
+        "mean_spread_max_min": 0.9786850021731285,
+        "mean_spread_p90_p10": 0.2686518755808461,
+        "median_rate_all_radii": 1.9748467383265051,
+        "median_rate_interior": 1.9970701003676368,
+        "median_rate_scri": 1.0199866611364996,
+        "median_spread_max_min": 0.982369210943034,
+        "median_spread_p90_p10": 0.2645602515118297,
+        "processed_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/hyperboloid/processed_rates.npz",
+        "rate_kind": "local_power_index",
+        "raw_path": "runs/decay_rate_homogeneity_lm00_p3_equal_dt/hyperboloid/raw_ylm_l0.npz",
+        "scri_rho": 1.0,
+        "summary_window": [
+          40.0,
+          80.0
+        ]
+      }
+    }
+  },
+  "command": [
+    "code/decay_rate_homogeneity.py",
+    "--output",
+    "runs/decay_rate_homogeneity_lm00_p3_equal_dt",
+    "--nr",
+    "96",
+    "--ntheta",
+    "6",
+    "--nphi",
+    "8",
+    "--amplitude",
+    "1.0",
+    "--r0",
+    "0.3",
+    "--sigma",
+    "0.08",
+    "--stationary-t-end",
+    "80",
+    "--homothetic-t-end",
+    "7",
+    "--stationary-dt",
+    "0.01",
+    "--homothetic-dt",
+    "0.01",
+    "--stationary-diag-every",
+    "10",
+    "--homothetic-diag-every",
+    "10",
+    "--stationary-summary-min",
+    "40",
+    "--stationary-summary-max",
+    "80",
+    "--homothetic-summary-min",
+    "4",
+    "--homothetic-summary-max",
+    "7",
+    "--solver-ncc-cutoff",
+    "1e-18",
+    "--solver-entry-cutoff",
+    "1e-18",
+    "--no-use-cache"
+  ],
+  "created_utc": "2026-06-15T14:11:07.172025+00:00",
+  "git_commit": "d97a34128bf14aaf83934cb17fdea93ab5d7cb92",
+  "git_worktree_modified": true,
+  "output": "runs/decay_rate_homogeneity_lm00_p3_equal_dt",
+  "packages": {
+    "dedalus": "3.0.4",
+    "dedalus_public": "dedalus.public",
+    "numpy": "2.4.0"
+  },
+  "python": "3.12.9 | packaged by conda-forge | (main, Mar  4 2025, 22:45:25) [Clang 18.1.8 ]",
+  "reproduce": [
+    "conda run -n dedalus3 python code/decay_rate_homogeneity.py",
+    "conda run -n dedalus3 python fig/decay_rate_homogeneity_curves.py"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "balance_final_relative": -1.1713349732219617e-09,
+  "balance_max_abs_relative": 1.1794704437884801e-09,
+  "balance_rms_relative": 1.0480030697191607e-09,
+  "config_path": "runs/energy_balance_regular_dt0001/homothetic/config.json",
+  "coordinate_system": "homothetic",
+  "data_path": "runs/energy_balance_regular_dt0001/homothetic/energy_balance.npz",
+  "energy_final": 8.4537179511357e-17,
+  "energy_final_over_initial": 8.993454712790946e-11,
+  "energy_initial": 9.399856029866248e-07,
+  "flux_integral_final": 9.399856018010496e-07,
+  "flux_integral_final_over_initial": 0.9999999987387305,
+  "max_flux": 5.623274703750053e-06,
+  "mean_flux": 4.699458063200327e-07,
+  "num_samples": 10001,
+  "t_end": 1.9999999999997962,
+  "t_start": 0.0
+}

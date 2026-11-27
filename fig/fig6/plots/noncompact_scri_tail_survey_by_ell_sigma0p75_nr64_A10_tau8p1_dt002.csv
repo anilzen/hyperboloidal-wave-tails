@@ -1,0 +1,13 @@
+ell,label,case_dir,q_expected,q_median,q_fit,fit_min,fit_max_for_rates,tau_final,Nr,Ntheta,Nphi,dt,A,sigma
+0,p=3,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_tau8p1_dt002/p3_l0,1,1.0034040233259276,1.004118845586653,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+0,p=5,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_tau8p1_dt002/p5_l0,1,1.004007302654486,1.0048496169938903,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+0,p=7,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_p7_tau8p1_dt002/p7_l0,1,1.0040072348681264,1.0048494769749563,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+0,p=0 (linear),data/linear_noncompact_A10/p3_l0,1,1.0040072348697464,1.0048494769739218,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+1,p=3,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_tau8p1_dt002/p3_l1,2,1.9818968867389515,1.9778203689575367,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+1,p=5,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_tau8p1_dt002/p5_l1,2,1.9833254322985852,1.97958903310577,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+1,p=7,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_p7_tau8p1_dt002/p7_l1,2,1.983323264931471,1.9795864020907663,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+1,p=0 (linear),data/linear_noncompact_A10/p3_l1,2,1.9833232685177506,1.9795864064322195,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+2,p=3,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_tau8p1_dt002/p3_l2,3,2.9998600285275074,2.9997991909149673,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+2,p=5,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_tau8p1_dt002/p5_l2,3,2.999897285278422,2.999842049124217,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+2,p=7,data/noncompact_scri_tail_survey_sigma0p75_nr64_A10_p7_tau8p1_dt002/p7_l2,3,2.9998973234952473,2.999843136547695,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75
+2,p=0 (linear),data/linear_noncompact_A10/p3_l2,3,2.999897278122603,2.9998430741933286,5.0,7.92,8.1,64,16,4,0.02,10.0,0.75

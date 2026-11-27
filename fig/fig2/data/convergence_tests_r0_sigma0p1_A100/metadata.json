@@ -1,0 +1,135 @@
+{
+  "case_summaries": [
+    {
+      "convergence_json": "runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/convergence.json",
+      "coordinate": "homothetic",
+      "fit_available": false,
+      "fit_kappa_l2_rms": NaN,
+      "minimum_l2_rms_error": 4.61482540498022e-19,
+      "minimum_linf_abs_error": 9.6756244726153e-18,
+      "p": 0
+    },
+    {
+      "convergence_json": "runs/convergence_tests_r0_sigma0p1_A100/homothetic/p3/convergence.json",
+      "coordinate": "homothetic",
+      "fit_available": false,
+      "fit_kappa_l2_rms": NaN,
+      "minimum_l2_rms_error": 4.581221834534517e-19,
+      "minimum_linf_abs_error": 1.212809752616692e-17,
+      "p": 3
+    },
+    {
+      "convergence_json": "runs/convergence_tests_r0_sigma0p1_A100/homothetic/p5/convergence.json",
+      "coordinate": "homothetic",
+      "fit_available": false,
+      "fit_kappa_l2_rms": NaN,
+      "minimum_l2_rms_error": 4.77755170130191e-19,
+      "minimum_linf_abs_error": 1.7074059029545837e-17,
+      "p": 5
+    },
+    {
+      "convergence_json": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p0/convergence.json",
+      "coordinate": "stationary",
+      "fit_available": false,
+      "fit_kappa_l2_rms": NaN,
+      "minimum_l2_rms_error": 9.760201754753155e-19,
+      "minimum_linf_abs_error": 2.7435661859362805e-17,
+      "p": 0
+    },
+    {
+      "convergence_json": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p3/convergence.json",
+      "coordinate": "stationary",
+      "fit_available": false,
+      "fit_kappa_l2_rms": NaN,
+      "minimum_l2_rms_error": 8.754512377404452e-19,
+      "minimum_linf_abs_error": 2.4403042371453544e-17,
+      "p": 3
+    },
+    {
+      "convergence_json": "runs/convergence_tests_r0_sigma0p1_A100/stationary/p5/convergence.json",
+      "coordinate": "stationary",
+      "fit_available": false,
+      "fit_kappa_l2_rms": NaN,
+      "minimum_l2_rms_error": 8.003618662131284e-19,
+      "minimum_linf_abs_error": 1.6811952950495206e-17,
+      "p": 5
+    }
+  ],
+  "command": [
+    "studies/convergence_tests/run_convergence.py",
+    "--output",
+    "runs/convergence_tests_r0_sigma0p1_A100",
+    "--power",
+    "0",
+    "--power",
+    "3",
+    "--power",
+    "5",
+    "--nr-values",
+    "16",
+    "24",
+    "32",
+    "40",
+    "48",
+    "56",
+    "64",
+    "80",
+    "96",
+    "--reference-nr",
+    "128",
+    "--ntheta",
+    "16",
+    "--nphi",
+    "4",
+    "--t-end",
+    "2.0",
+    "--dt",
+    "0.005",
+    "--r0",
+    "0.0",
+    "--sigma",
+    "0.1",
+    "--amplitude",
+    "0=100",
+    "--amplitude",
+    "3=100",
+    "--amplitude",
+    "5=100",
+    "--solver-ncc-cutoff",
+    "1e-15",
+    "--solver-entry-cutoff",
+    "1e-15"
+  ],
+  "coordinates": [
+    "homothetic",
+    "stationary"
+  ],
+  "created_utc": "2026-06-12T01:49:16.699527+00:00",
+  "git_commit": "d97a34128bf14aaf83934cb17fdea93ab5d7cb92",
+  "git_worktree_modified": true,
+  "nr_values": [
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    80,
+    96
+  ],
+  "output": "runs/convergence_tests_r0_sigma0p1_A100",
+  "packages": {
+    "dedalus": "3.0.4",
+    "numpy": "2.4.0"
+  },
+  "powers": [
+    0,
+    3,
+    5
+  ],
+  "purpose": "coefficient-space self-convergence for stationary and homothetic evolutions at p=0,3,5",
+  "python": "3.12.9 | packaged by conda-forge | (main, Mar  4 2025, 22:45:25) [Clang 18.1.8 ]",
+  "reference_nr": 128,
+  "script": "studies/convergence_tests/run_convergence.py"
+}

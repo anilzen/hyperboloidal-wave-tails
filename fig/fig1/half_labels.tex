@@ -1,0 +1,20 @@
+  % CONFORMAL BOUNDARY
+  % Corners
+  \coordinate (O) at (axis cs:0,0) ; 
+  \coordinate (N) at ( axis cs:0, 1);
+  \coordinate (E) at ( axis cs:1, 0);
+  \draw[null, thick] (N) -- (E);
+  \draw[thick] (E) -- (O) -- (N);
+  \draw[thick, fill=white] (N) circle (1.5pt); 
+  % \draw[thick, fill=white] (S) circle (1.5pt); 
+  \draw[thick, fill=white] (E) circle (1.5pt); 
+  % Midpoints
+  \coordinate (NE) at  (axis cs: 0.5,0.5);
+  % \coordinate (SE) at  (axis cs: 0.5,-0.5);
+
+  % LABELS
+  \node[above] at (N) {$i^+$};
+  % \node[below] at (S) {$i^-$};
+  \node[right] at (E) {$i^0$};
+  \node[above right] at (NE) {$\scri^+$};
+  % \node[below right] at (SE) {$\scri^-$};

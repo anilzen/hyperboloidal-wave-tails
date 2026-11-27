@@ -1,0 +1,34 @@
+{
+  "amplitude": 10.0,
+  "case": "p7_l1",
+  "case_dir": "runs/noncompact_scri_tail_survey_sigma0p75_nr64_A10_p7_tau8p1_dt002/p7_l1",
+  "ell": 1,
+  "expected_scri_rate_reference": 5.0,
+  "fit_summary_path": "runs/noncompact_scri_tail_survey_sigma0p75_nr64_A10_p7_tau8p1_dt002/p7_l1/fit_summary.csv",
+  "m": 0,
+  "median_abs_target_scri": 6.062721123454794e-07,
+  "median_q_target_all_summary_radii": 1.9843207090563624,
+  "median_q_target_scri": 1.9843184577655393,
+  "median_spread_p90_p10_summary_radii": 3.282335649057444e-06,
+  "nonlinear_sign": 1.0,
+  "nonlinear_sign_label": "focusing",
+  "p": 7,
+  "processed_path": "runs/noncompact_scri_tail_survey_sigma0p75_nr64_A10_p7_tau8p1_dt002/p7_l1/processed_rates.npz",
+  "radii_count": 24,
+  "raw_path": "runs/noncompact_scri_tail_survey_sigma0p75_nr64_A10_p7_tau8p1_dt002/p7_l1/raw_ylm.npz",
+  "rho_max": 1.0,
+  "rho_min": 0.35,
+  "status": "stable",
+  "summary_rho_window": [
+    0.9,
+    1.0
+  ],
+  "summary_window": [
+    5.0,
+    8.1
+  ],
+  "target_timeseries_path": "runs/noncompact_scri_tail_survey_sigma0p75_nr64_A10_p7_tau8p1_dt002/p7_l1/ell1_radii_timeseries.csv",
+  "tau_end": 8.1,
+  "tau_start": 0.0,
+  "time_samples": 407
+}

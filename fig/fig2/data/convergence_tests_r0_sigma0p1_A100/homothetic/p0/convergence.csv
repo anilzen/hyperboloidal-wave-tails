@@ -1,0 +1,11 @@
+coordinate,p,nr,reference_nr,is_reference,coeff_path,common_shape,error_l2_abs,error_l2_rms,error_linf_abs
+homothetic,0,16,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0016/final_coefficients.npz,"[2, 29, 16]",7.924260802234504e-05,2.60126604747884e-06,4.662992703571977e-05
+homothetic,0,24,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0024/final_coefficients.npz,"[2, 29, 24]",3.847908908711393e-06,1.0313478434858761e-07,2.1556493209343543e-06
+homothetic,0,32,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0032/final_coefficients.npz,"[2, 29, 32]",7.947501390263784e-08,1.8447674479095291e-09,3.56327742054184e-08
+homothetic,0,40,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0040/final_coefficients.npz,"[2, 29, 40]",3.57369377022265e-10,7.419477849961527e-12,1.435613233966252e-10
+homothetic,0,48,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0048/final_coefficients.npz,"[2, 29, 48]",5.093769214220048e-13,9.653941189356666e-15,2.2571756621954768e-13
+homothetic,0,56,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0056/final_coefficients.npz,"[2, 29, 56]",4.347156682388878e-16,7.627764624635257e-18,1.5043248065651148e-16
+homothetic,0,64,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0064/final_coefficients.npz,"[2, 29, 64]",3.1671257129993513e-17,5.198299747403128e-19,1.4634563087937236e-17
+homothetic,0,80,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0080/final_coefficients.npz,"[2, 29, 80]",3.167232446464567e-17,4.649657331167535e-19,1.5776571145344294e-17
+homothetic,0,96,128,0,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0096/final_coefficients.npz,"[2, 29, 96]",3.4435380652859693e-17,4.61482540498022e-19,9.6756244726153e-18
+homothetic,0,128,128,1,runs/convergence_tests_r0_sigma0p1_A100/homothetic/p0/Nr0128/final_coefficients.npz,"[2, 29, 128]",0.0,0.0,0.0

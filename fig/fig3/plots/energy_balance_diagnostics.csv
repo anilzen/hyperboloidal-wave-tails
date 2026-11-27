@@ -1,0 +1,17 @@
+coordinate_system,quantity,value
+hyperboloid,t_end,1.9999999999997962
+hyperboloid,num_samples,10001
+hyperboloid,energy_initial,1.759061820504854e-06
+hyperboloid,energy_final_over_initial,0.0014112774875614572
+hyperboloid,flux_integral_final_over_initial,0.998588722376544
+hyperboloid,balance_final_relative,-1.358946538937784e-10
+hyperboloid,balance_max_abs_relative,1.631694262843944e-10
+hyperboloid,balance_rms_relative,1.3028323075135284e-10
+homothetic,t_end,1.9999999999997962
+homothetic,num_samples,10001
+homothetic,energy_initial,9.399856029866248e-07
+homothetic,energy_final_over_initial,8.993454712790946e-11
+homothetic,flux_integral_final_over_initial,0.9999999987387305
+homothetic,balance_final_relative,-1.1713349732219617e-09
+homothetic,balance_max_abs_relative,1.1794704437884801e-09
+homothetic,balance_rms_relative,1.0480030697191607e-09

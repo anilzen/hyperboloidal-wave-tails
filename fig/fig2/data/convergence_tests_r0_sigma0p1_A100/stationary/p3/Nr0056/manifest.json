@@ -1,0 +1,64 @@
+{
+  "comparison": {
+    "kind": "final coefficient-space self-convergence",
+    "reference_nr": 128,
+    "truncate_to_common_coefficient_shape": true
+  },
+  "config": {
+    "Nphi": 4,
+    "Nr": 56,
+    "Ntheta": 16,
+    "amplitude": 100.0,
+    "blowup_abs_threshold": 1000000.0,
+    "blowup_check_every": 25,
+    "counter_example_kappa": 0.5,
+    "counter_example_lambda": 0.7905694150420949,
+    "dealias": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "diag_energy_every": 1,
+    "diag_extract_every": 1,
+    "diag_extract_radii": [
+      1.0
+    ],
+    "diag_h5_dir": "viz3d",
+    "diag_h5_max_writes": 200,
+    "diag_h5_scales": 1.0,
+    "diag_h5_sim_dt": 0.05,
+    "diag_lmax": 8,
+    "diag_scale": 1.0,
+    "diag_write_h5": false,
+    "dt_sim": 0.005,
+    "ell_init": 1,
+    "gauss_center": [
+      0.0,
+      0.0,
+      0.35
+    ],
+    "gauss_sigma": 0.08,
+    "init_type": "lm",
+    "m_init": 0,
+    "nonlinear_power": 3,
+    "output_scale": 1.0,
+    "r0": 0.0,
+    "return_coefficients": true,
+    "return_history": false,
+    "rinne_lambda": 1.4142135623730951,
+    "rinne_normalize_angular": false,
+    "save_every": 1,
+    "sigma": 0.1,
+    "solver_entry_cutoff": 1e-15,
+    "solver_max_ncc_terms": null,
+    "solver_ncc_cutoff": 1e-15,
+    "t_end": 2.0,
+    "tuning_lambda": -0.20987726
+  },
+  "coordinate_label": "stationary",
+  "nr": 56,
+  "p_label": 3,
+  "script": "studies/convergence_tests/run_convergence.py",
+  "solver_coordinate_system": "hyperboloid",
+  "solver_nonlinear_power": 3
+}

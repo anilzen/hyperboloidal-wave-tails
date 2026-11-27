@@ -1,0 +1,37 @@
+{
+  "active_nonlinear_power": null,
+  "amplitude": 10.0,
+  "case": "p3_l0",
+  "case_dir": "results/linear_noncompact_scri/runs/linear_noncompact_A10/p3_l0",
+  "ell": 0,
+  "expected_scri_rate_reference": 1.0,
+  "fit_summary_path": "results/linear_noncompact_scri/runs/linear_noncompact_A10/p3_l0/fit_summary.csv",
+  "linear": true,
+  "m": 0,
+  "median_abs_target_scri": 0.002525430608132864,
+  "median_q_target_all_summary_radii": 1.0040878233037631,
+  "median_q_target_scri": 1.004087983726322,
+  "median_spread_p90_p10_summary_radii": 2.1669485616993e-07,
+  "nonlinear_sign": 1.0,
+  "nonlinear_sign_label": "focusing",
+  "p": 3,
+  "processed_path": "results/linear_noncompact_scri/runs/linear_noncompact_A10/p3_l0/processed_rates.npz",
+  "radii_count": 24,
+  "raw_path": "results/linear_noncompact_scri/runs/linear_noncompact_A10/p3_l0/raw_ylm.npz",
+  "requested_nonlinear_power": 3,
+  "rho_max": 1.0,
+  "rho_min": 0.35,
+  "status": "stable",
+  "summary_rho_window": [
+    0.9,
+    1.0
+  ],
+  "summary_window": [
+    5.0,
+    8.0
+  ],
+  "target_timeseries_path": "results/linear_noncompact_scri/runs/linear_noncompact_A10/p3_l0/ell0_radii_timeseries.csv",
+  "tau_end": 8.1,
+  "tau_start": 0.0,
+  "time_samples": 407
+}

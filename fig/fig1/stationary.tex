@@ -1,0 +1,43 @@
+% Author: Anil Zenginoglu
+\documentclass[border=3pt,tikz]{standalone}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+
+\usepackage{mathrsfs}
+\newcommand{\scri}{\mathscr{I}} % null infinity
+
+\def\bound{1.1}
+\tikzstyle{null}=[dashed, dash pattern=on 4pt off 1pt]
+
+\begin{document}
+\begin{tikzpicture}[scale=3]
+ \begin{axis}[
+  axis lines=none,
+  xmin=-0, xmax=\bound,
+  ymin=-\bound, ymax=\bound,
+  xtick=\empty,
+  ytick=\empty,
+  enlargelimits=true,
+  width=10cm,
+  height=10cm,
+  font=\large,
+  axis equal image,
+ ]
+
+% Read and plot each stationary hyperboloidal slice separately, clipped to the
+% future Penrose triangle. The offsets are chosen so the intersections with
+% scri+ are approximately uniformly spaced.
+\begin{scope}
+  \clip (axis cs:0,0) -- (axis cs:1,0) -- (axis cs:0,1) -- cycle;
+  \foreach \i in {0,...,27} {
+      \addplot[domain={0:0.9}] table [x=R_\i, y=T_\i, col sep=comma] {data/stationary.csv};
+      }
+\end{scope}
+% \addplot[black, thick, domain=0:0.5] {x};
+\input{half_labels.tex}
+
+\end{axis}
+
+\end{tikzpicture}
+\end{document}

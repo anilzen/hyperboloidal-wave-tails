@@ -1,0 +1,18 @@
+{
+  "balance_final_relative": -1.358946538937784e-10,
+  "balance_max_abs_relative": 1.631694262843944e-10,
+  "balance_rms_relative": 1.3028323075135284e-10,
+  "config_path": "runs/energy_balance_regular_dt0001/hyperboloid/config.json",
+  "coordinate_system": "hyperboloid",
+  "data_path": "runs/energy_balance_regular_dt0001/hyperboloid/energy_balance.npz",
+  "energy_final": 2.4825243465073733e-09,
+  "energy_final_over_initial": 0.0014112774875614572,
+  "energy_initial": 1.759061820504854e-06,
+  "flux_integral_final": 1.7565792959192997e-06,
+  "flux_integral_final_over_initial": 0.998588722376544,
+  "max_flux": 5.866228969539093e-06,
+  "mean_flux": 8.782021259441077e-07,
+  "num_samples": 10001,
+  "t_end": 1.9999999999997962,
+  "t_start": 0.0
+}

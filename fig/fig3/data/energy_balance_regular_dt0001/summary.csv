@@ -1,0 +1,3 @@
+coordinate_system,t_end,num_samples,energy_initial,energy_final_over_initial,flux_integral_final_over_initial,balance_final_relative,balance_max_abs_relative,balance_rms_relative,data_path
+hyperboloid,1.9999999999997962,10001,1.759061820504854e-06,0.0014112774875614572,0.998588722376544,-1.358946538937784e-10,1.631694262843944e-10,1.3028323075135284e-10,runs/energy_balance_regular_dt0001/hyperboloid/energy_balance.npz
+homothetic,1.9999999999997962,10001,9.399856029866248e-07,8.993454712790946e-11,0.9999999987387305,-1.1713349732219617e-09,1.1794704437884801e-09,1.0480030697191607e-09,runs/energy_balance_regular_dt0001/homothetic/energy_balance.npz

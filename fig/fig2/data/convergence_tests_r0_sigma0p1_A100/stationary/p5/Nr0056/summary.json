@@ -1,0 +1,18 @@
+{
+  "coeff_path": "runs/convergence_tests_p5_r0_sigma0p1_A100/stationary/p5/Nr0056/final_coefficients.npz",
+  "coefficient_l2": 2.158118263125112e-07,
+  "coefficient_linf": 1.8600972264917098e-07,
+  "coefficient_shape": [
+    2,
+    29,
+    56
+  ],
+  "config_path": "runs/convergence_tests_p5_r0_sigma0p1_A100/stationary/p5/Nr0056/config.json",
+  "coordinate": "stationary",
+  "final_time": 2.0,
+  "manifest_path": "runs/convergence_tests_p5_r0_sigma0p1_A100/stationary/p5/Nr0056/manifest.json",
+  "nr": 56,
+  "p": 5,
+  "solver_coordinate_system": "hyperboloid",
+  "solver_nonlinear_power": 5
+}
