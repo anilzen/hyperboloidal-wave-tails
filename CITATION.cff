@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this release if you use the simulation code or figure data."
-title: "hyp3d_wave: Simulations and figure data for semilinear wave tails"
+title: "hyperboloidal-wave-tails: Simulation code and figure data"
 type: software
 authors:
   - given-names: Anıl
@@ -10,6 +10,6 @@ authors:
   - given-names: Andrea
     family-names: Nützi
 version: 1.0.0
-repository-code: "https://github.com/anilzen/hyp3d_wave"
-url: "https://github.com/anilzen/hyp3d_wave/releases/tag/v1.0.0"
+repository-code: "https://github.com/anilzen/hyperboloidal-wave-tails"
+url: "https://github.com/anilzen/hyperboloidal-wave-tails/releases/tag/v1.0.0"
 license: GPL-3.0-or-later

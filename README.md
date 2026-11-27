@@ -1,4 +1,4 @@
-# hyp3d_wave
+# hyperboloidal-wave-tails
 
 Dedalus simulations and figure data for Anıl Zenginoğlu, Sebastiano Bernuzzi,
 and Andrea Nützi, “Semilinear wave equations in homothetic hyperboloidal
