@@ -5,8 +5,7 @@ and Andrea Nützi, “Semilinear wave equations in homothetic hyperboloidal
 coordinates and tail decay,” [Physical Review D](https://doi.org/10.1103/1pfg-5v66).
 
 Install [Dedalus v3](https://dedalus-project.readthedocs.io/en/latest/pages/installation.html)
-in a conda environment, then activate it. The Dedalus instructions cover MPI,
-FFTW, and Apple Silicon. The runs used Python 3.12 and Dedalus 3.0.4. The plotting
+in a conda environment, then activate it. The runs used Python 3.12 and Dedalus 3.0.4. The plotting
 scripts use NumPy, SciPy, and Matplotlib. Figure 1 also uses LaTeX with TikZ and
 `latexmk`.
 
